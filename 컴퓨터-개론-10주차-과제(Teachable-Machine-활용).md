@@ -9,7 +9,7 @@
 ### 사용 도구	
 Google Teachable Machine (Standard image model)
 
-## 2. 핵심 개념 요약 (자신의 언어로 정리)
+## 2. 핵심 개념 요약
 본 실습 과제를 통해 학습한 딥러닝 및 웹 배포 관련 핵심 개념 5가지를 다음과 같이 요약했습니다.
 
 ### 지도 학습 (Supervised Learning)	
