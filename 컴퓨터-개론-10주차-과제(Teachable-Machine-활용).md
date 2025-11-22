@@ -54,4 +54,5 @@ AI 모델에게 정답(Label)이 무엇인지 알려주는 데이터를 입력�
 ## 4. 최종 제출물
 ### 최종 웹 배포 URL
 Netlify URL: https://week10homework.netlify.app/
+
 Teachable Machine URL: https://teachablemachine.withgoogle.com/models/NStQOrNlf/
