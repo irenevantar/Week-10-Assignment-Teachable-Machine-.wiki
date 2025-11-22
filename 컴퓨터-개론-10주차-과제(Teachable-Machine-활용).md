@@ -52,5 +52,6 @@ AI 모델에게 정답(Label)이 무엇인지 알려주는 데이터를 입력�
 해당 강아지 품종의 외모 특징이 시바견과 유사하지만, 학습된 퍼그의 특징 중 일부(예: 짧은 털, 특정 얼굴형)와 유사하게 인식되어 모델이 명확한 결론을 내리지 못하고 두 클래스 사이에서 갈등하는 것으로 보입니다. 학습 데이터의 다양성 부족이나 두 품종의 특징 경계가 모호한 이미지에 대한 학습 부족이 원인일 수 있습니다.
 
 ## 4. 최종 제출물
-
-최종 웹 배포 URL: https://teachablemachine.withgoogle.com/models/NStQOrNlf/
+### 최종 웹 배포 URL
+Netlify URL: https://week10homework.netlify.app/
+Teachable Machine URL: https://teachablemachine.withgoogle.com/models/NStQOrNlf/
